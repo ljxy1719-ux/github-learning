@@ -24,7 +24,7 @@
 ## 学习笔记
 
 （从今天开始，每天在这里记录学到的内容）
-
+- 2026-11-29：建好了我的第一个仓库，完成第一次提交！
 ## 参考资料
 - GitHub Skills 官方实操教程：https://skills.github.com
 - 《Pro Git》中文版：https://git-scm.com/book/zh
